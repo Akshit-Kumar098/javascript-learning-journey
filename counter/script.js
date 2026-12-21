@@ -6,12 +6,17 @@ let count = document.querySelector("#count");
 let value = 0;
 
 increase.addEventListener("click", () => {
-    value++;
+    if(value<10){
+     value++;
+    }
+
     count.textContent = value;
 });
 
 decrease.addEventListener("click", () => {
-    value--;
+    if(value>0){
+        value--;
+    }
     count.textContent = value;
 });
 
