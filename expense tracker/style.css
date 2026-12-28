@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+    padding: 40px 15px;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px #00000015;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.balance {
+    background: #18294c;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.balance h2 {
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+.summary {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.income, .expense {
+    flex: 1;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.income {
+    background: #dcfce7;
+    color: green;
+}
+
+.expense {
+    background: #fee2e2;
+    color: red;
+}
+
+.summary p {
+    font-size: 22px;
+    margin-top: 8px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input, select {
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #18294c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#transactionList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#transactionList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: #f3f4f6;
+    border-radius: 6px;
+}
+
+.deleteBtn {
+    background: red;
+    padding: 6px 10px;
+}
